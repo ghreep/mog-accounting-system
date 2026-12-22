@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300">
+<rect width="720" height="300" rx="24" fill="#123b4b"/>
+<rect x="12" y="12" width="696" height="276" rx="18" fill="none" stroke="#d7aa4a" stroke-width="3"/>
+<g fill="#f4eddd" stroke="#d7aa4a" stroke-width="3" stroke-linejoin="round">
+<path d="M58 216V118c0-43 27-75 66-75 35 0 59 27 59 62 0 24-11 43-28 56l20 28 25 8v19H58Z"/>
+<path d="M93 95c5-25 23-40 43-40 22 0 37 15 39 37-12-9-24-10-37-4-15 7-20 18-25 32-13-5-21-13-20-25Z" fill="#d7aa4a"/>
+<path d="M88 166c15 10 35 14 55 9l24 25-8 16H73Z" fill="#d7aa4a"/>
+</g>
+<text x="240" y="150" fill="#f4eddd" font-family="Georgia,serif" font-size="112" letter-spacing="5">MOG</text>
+<text x="250" y="210" fill="#d7aa4a" font-family="Georgia,serif" font-size="42" letter-spacing="12">ARTSPACE</text>
+<path d="M250 230H650" stroke="#d7aa4a" stroke-width="2"/>
+<text x="252" y="266" fill="#f4eddd" font-family="Georgia,serif" font-size="22" letter-spacing="6">ALEXANDRIA · EGYPT</text>
+</svg>
